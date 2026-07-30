@@ -1,0 +1,6 @@
+{
+  "name": "Exploradores del Espacio",
+  "description": "Plataforma interactiva de aprendizaje infantil con misiones galácticas, programación de rutas para el robot, pasaporte espacial, álbum de estampas y asistente IA RoboExplorador.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

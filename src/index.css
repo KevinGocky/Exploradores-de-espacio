@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Fredoka:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0');
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-quicksand: 'Quicksand', 'Plus Jakarta Sans', sans-serif;
+    --font-display: 'Quicksand', 'Fredoka', cursive, sans-serif;
+    --font-body: 'Quicksand', 'Plus Jakarta Sans', sans-serif;
+
+    /* Cosmic Adventure System Design Tokens */
+    --color-cosmic-bg: #faf8ff;
+    --color-cosmic-primary: #0038a4;
+    --color-cosmic-primary-container: #2a52be;
+    --color-cosmic-secondary: #705d00;
+    --color-cosmic-secondary-container: #fcd400;
+    --color-cosmic-tertiary: #004e11;
+    --color-cosmic-tertiary-container: #00691b;
+    --color-cosmic-surface-container: #eeedf7;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: var(--color-cosmic-bg);
+    color: #1a1b22;
+    overflow-x: hidden;
+  }
+
+  .dark body {
+    background-color: #0b0d17;
+    color: #f1f3fd;
+  }
+}
+
+/* Cosmic 3D Tactile Buttons with Stacked Lip Shadow */
+.cosmic-btn-primary {
+  background-color: #0038a4;
+  color: #ffffff;
+  box-shadow: 0 6px 0 0 #002268;
+  border-radius: 9999px;
+  transition: all 0.12s ease-in-out;
+}
+
+.cosmic-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 0 0 #002268;
+}
+
+.cosmic-btn-primary:active {
+  transform: translateY(4px);
+  box-shadow: 0 2px 0 0 #002268;
+}
+
+.cosmic-btn-secondary {
+  background-color: #fcd400;
+  color: #6e5c00;
+  box-shadow: 0 6px 0 0 #c4a500;
+  border-radius: 9999px;
+  transition: all 0.12s ease-in-out;
+}
+
+.cosmic-btn-secondary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 0 0 #c4a500;
+}
+
+.cosmic-btn-secondary:active {
+  transform: translateY(4px);
+  box-shadow: 0 2px 0 0 #c4a500;
+}
+
+.cosmic-btn-tertiary {
+  background-color: #00691b;
+  color: #ffffff;
+  box-shadow: 0 6px 0 0 #004210;
+  border-radius: 9999px;
+  transition: all 0.12s ease-in-out;
+}
+
+.cosmic-btn-tertiary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 0 0 #004210;
+}
+
+.cosmic-btn-tertiary:active {
+  transform: translateY(4px);
+  box-shadow: 0 2px 0 0 #004210;
+}
+
+.cosmic-btn-neutral {
+  background-color: #e8e7f1;
+  color: #1a1b22;
+  box-shadow: 0 6px 0 0 #c4c5d5;
+  border-radius: 9999px;
+  transition: all 0.12s ease-in-out;
+}
+
+.cosmic-btn-neutral:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 0 0 #c4c5d5;
+}
+
+.cosmic-btn-neutral:active {
+  transform: translateY(4px);
+  box-shadow: 0 2px 0 0 #c4c5d5;
+}
+
+.cosmic-card {
+  background-color: #ffffff;
+  border: 4px solid #0038a4;
+  border-radius: 24px;
+  box-shadow: 0 10px 30px -5px rgba(0, 56, 164, 0.12);
+}
+
+.cosmic-card-subtle {
+  background-color: #faf8ff;
+  border: 3px solid #e2e1eb;
+  border-radius: 24px;
+}
+
+/* Cosmic grid background pattern */
+.grid-cell {
+  background-size: 32px 32px;
+  background-image: 
+    linear-gradient(to right, rgba(0, 56, 164, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 56, 164, 0.08) 1px, transparent 1px);
+}
+
+/* Animations */
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.4; transform: scale(1); }
+  50% { opacity: 0.8; transform: scale(1.1); }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 2s infinite ease-in-out;
+}
+
+@keyframes floatItem {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-8px) rotate(3deg); }
+}
+
+.animate-float {
+  animation: floatItem 3.5s infinite ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+/* Material Symbols icon sizing */
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  vertical-align: middle;
+}
+
